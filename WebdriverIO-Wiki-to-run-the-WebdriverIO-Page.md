@@ -1,15 +1,15 @@
-Pre-requities
+# Pre-requisites
 
 1. Should have node above 12(npx)
 2. Should have chrome browser installed in the machine where you are running.
 
 
 
-Step to Run 
+# Step to Run 
 
 1. Please download the zip and unzip it.
 2. Place the extracted folder in the Visual Studio Code.
-3. Go inside the folder from terminal and run below command
+3. Go inside the folder from the terminal and run the below command
 4. npm install @wdio/cli
 5. npx wdio config
 
@@ -22,13 +22,15 @@ Step to Run
 * `Which reporter do you want to use? : Select dot and allure using keyboard arrow keys and space and then hit enter`
 * `Do you want to add a service to your test setup? : Select using only selenium-standalone keyboard arrow keys and space and then hit enter`
 * `What is the base url? : Hit enter`
-   
-6. Then finally run the test caes by running following command 
+
+![image](https://user-images.githubusercontent.com/51946480/135834254-44ed5b13-10f0-4abb-adbc-1a21acd3dd11.png)
+
+6. Then finally run the test case by running the following command 
 npx wdio run wdio.conf.js
 
 
 
-Data change
+# Data change
 
 1. go to the login.feature(TestCucumberPorject-->features-->login.feature).
 2. In the example section please change the data.
